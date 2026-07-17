@@ -1,0 +1,314 @@
+@font-face {
+  font-family: "pangolin-regular";
+  src: url("../Fonts/Pangolin/Pangolin-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "amarante-regular";
+  src: url("../Fonts/Amarante/Amarante-Regular.ttf") format("truetype");
+}
+/* Common Styles */
+.main-content {
+  max-width: 1920px;
+  margin: 0 auto;
+}
+
+.custom-container {
+  padding: 0px 64px;
+}
+
+/* Common Banner Section */
+.common-banner-section {
+  position: relative;
+}
+.common-banner-section .banner-image img {
+  width: 100%;
+  height: 400px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.common-banner-section .banner-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+}
+.common-banner-section .banner-content .banner-title {
+  font-family: "amarante-regular";
+  font-size: 48px;
+  line-height: 56px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+.common-banner-section .banner-content .banner-description {
+  font-family: "pangolin-regular";
+  font-size: 18px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Text Image Section */
+.text-image-section {
+  padding: 60px 0px;
+  background-image: url("../Images/About-us-text-image-content.png");
+  background-size: cover;
+}
+.text-image-section.image-left .split-content {
+  flex-direction: row-reverse;
+}
+.text-image-section .split-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.text-image-section .split-content .text-content {
+  width: 48%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.text-image-section .split-content .text-content .heading {
+  font-family: "amarante-regular";
+  font-size: 36px;
+  line-height: 44px;
+  text-transform: uppercase;
+  color: #fff;
+}
+.text-image-section .split-content .text-content .description {
+  font-family: "pangolin-regular";
+  font-size: 18px;
+  line-height: 28px;
+  color: #ADAAAA;
+  padding-left: 20px;
+  border-left: 8px solid #8B0000;
+}
+.text-image-section .split-content .image-content {
+  width: 48%;
+  text-align: center;
+}
+.text-image-section .split-content .image-content img {
+  width: 100%;
+  height: auto;
+}
+
+/* Why People Choose Us Section */
+.why-people-fear-us-section {
+  padding: 60px 0px;
+  background-image: url("../Images/Why-people-fear-us.png");
+  background-size: cover;
+  background-position: center;
+}
+.why-people-fear-us-section .heading {
+  font-family: "amarante-regular";
+  font-size: 36px;
+  line-height: 44px;
+  text-transform: uppercase;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.why-people-fear-us-section .description {
+  font-family: "pangolin-regular";
+  font-size: 18px;
+  line-height: 28px;
+  color: #FFF;
+  text-align: center;
+}
+.why-people-fear-us-section .cards-layers-list {
+  padding: 0px;
+  margin: 0px;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+.why-people-fear-us-section .cards-layers-list .card-item .card {
+  padding: 30px 20px;
+  border: 0px;
+  border-radius: 0px;
+  background: url("../Images/Why-people-fear-us-card.png");
+  background-size: cover;
+  min-height: 360px;
+  max-width: 250px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.why-people-fear-us-section .cards-layers-list .card-item .card .card-title {
+  font-family: "amarante-regular";
+  font-size: 18px;
+  line-height: 26px;
+  text-transform: uppercase;
+  color: #fff;
+  margin-bottom: 10px;
+}
+.why-people-fear-us-section .cards-layers-list .card-item .card .card-description {
+  font-family: "pangolin-regular";
+  font-size: 14px;
+  line-height: 22px;
+  color: #ADAAAA;
+}
+.why-people-fear-us-section .cards-layers-list .card-item:nth-child(2), .why-people-fear-us-section .cards-layers-list .card-item:nth-child(4) {
+  margin-top: 50px;
+}
+.why-people-fear-us-section .cards-layers-list .card-item:nth-child(1), .why-people-fear-us-section .cards-layers-list .card-item:nth-child(5) {
+  margin-top: 100px;
+}
+
+/* Gallery Section */
+.gallery-section {
+  padding: 60px 0px;
+  background-image: url("../Images/Gallery.png");
+  background-size: cover;
+  background-position: center;
+}
+.gallery-section .heading {
+  font-family: "amarante-regular";
+  font-size: 36px;
+  line-height: 44px;
+  text-transform: uppercase;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.gallery-section .description {
+  font-family: "pangolin-regular";
+  font-size: 18px;
+  line-height: 28px;
+  color: #FFF;
+  text-align: center;
+}
+.gallery-section .gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, max-content));
+  justify-content: center;
+  gap: 40px;
+  margin-top: 40px;
+}
+.gallery-section .gallery-grid .gallery-item img {
+  width: 100%;
+  height: auto;
+}
+
+/* FAQ Section */
+.faq-section {
+  padding: 60px 0px;
+  background-image: url("../Images/Gallery.png");
+  background-size: cover;
+  background-position: center;
+}
+.faq-section .faq-items {
+  display: flex;
+  flex-direction: column;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.faq-section .faq-items .faq-item {
+  margin-bottom: 20px;
+  background-image: url("../Images/FAQ-bg.png");
+  background-size: cover;
+  background-position: center;
+  padding: 30px 60px;
+  width: 100%;
+}
+.faq-section .faq-items .faq-item .faq-question {
+  font-family: "amarante-regular";
+  font-size: 24px;
+  line-height: 32px;
+  text-transform: uppercase;
+  color: #fff;
+  cursor: pointer;
+}
+.faq-section .faq-items .faq-item .faq-answer {
+  font-family: "pangolin-regular";
+  font-size: 18px;
+  line-height: 26px;
+  color: #FFF;
+  margin-top: 10px;
+}
+
+/* Contact Section */
+.contact-us-section {
+  padding: 60px 0px;
+  background-image: url("../Images/Gallery.png");
+  background-size: cover;
+  background-position: center;
+}
+.contact-us-section .split-section {
+  display: flex;
+  justify-content: space-between;
+}
+.contact-us-section .split-section .map-area {
+  width: 48%;
+  background-size: cover;
+  background-image: url("../Images/contact-us-bg.png");
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.contact-us-section .split-section .map-area .map-iframe {
+  height: 360px;
+}
+.contact-us-section .split-section .map-area .map-address {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.contact-us-section .split-section .map-area .map-address img {
+  width: -moz-fit-content;
+  width: fit-content;
+}
+.contact-us-section .split-section .map-area .map-address .title {
+  font-family: "amarante-regular";
+  font-size: 18px;
+  line-height: 26px;
+  text-transform: uppercase;
+  color: #fff;
+}
+.contact-us-section .split-section .map-area .map-address .description {
+  font-family: "pangolin-regular";
+  font-size: 14px;
+  line-height: 22px;
+  color: #FFF;
+}
+.contact-us-section .split-section .contact-info {
+  width: 48%;
+}
+.contact-us-section .split-section .contact-info .contact-item {
+  background-size: cover;
+  background-image: url("../Images/contact-us-bg.png");
+  padding: 20px;
+}
+.contact-us-section .split-section .contact-info .contact-item .call-area {
+  display: flex;
+  gap: 20px;
+}
+.contact-us-section .split-section .contact-info .contact-item .call-area .icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.contact-us-section .split-section .contact-info .contact-item .call-area .icon img {
+  width: -moz-fit-content;
+  width: fit-content;
+}
+.contact-us-section .split-section .contact-info .contact-item .call-area .icon .title {
+  font-family: "amarante-regular";
+  font-size: 18px;
+  line-height: 26px;
+  text-transform: uppercase;
+  color: #fff;
+}
+.contact-us-section .split-section .contact-info .contact-item .call-area .content .description {
+  font-family: "pangolin-regular";
+  font-size: 14px;
+  line-height: 22px;
+  color: #FFF;
+}/*# sourceMappingURL=style.css.map */
